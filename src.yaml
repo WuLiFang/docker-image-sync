@@ -44,3 +44,7 @@ docker.io:
       - "latest"
     openspeedtest/latest:
       - "latest"
+    requarks/wiki:
+      - "3"
+    postgres:
+      - "18"
